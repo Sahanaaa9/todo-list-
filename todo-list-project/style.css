@@ -1,0 +1,105 @@
+.completed {
+  text-decoration: line-through;
+  color: gray;
+  border: 1px solid gray;
+}
+body { 
+  background: rgb(0,0,0);
+  background: radial-gradient(circle, rgba(0,0,0,0.028124999999999956) 0%, rgb(94, 120, 130) 100%);
+  background-image: url("background.jpg"); /* Path to your image */
+  background-size: cover;      /* Make it cover the whole screen */
+  background-position: center; /* Center the image */
+  background-repeat: no-repeat;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 50px;
+}
+#todo-container {
+  background: rgb(41, 33, 33);
+  width: 400px;
+  margin: 0 auto;
+  border: 2px solid #0033ff;
+  padding: 20px;
+  color: white;
+  border-radius: 15px;
+}
+#todo-container {
+  background: rgb(41, 33, 33);
+  width: 400px;
+  margin: 0 auto;
+  border: 2px solid #0033ff;
+  padding: 20px;
+  color: white;
+  border-radius: 15px;
+}
+#header {
+  margin: 5px;
+  font-size: 20px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px; 
+}
+
+#input-box {
+  width: 200px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-right: 5px;
+  font-size: 25px;
+}
+
+#input-button {
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.4s;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #5b9661;
+}
+
+#input-button:hover {
+  background-color: #9eb7fd; 
+}
+#list-container li span {
+  font-size: 20px; 
+  font-weight: 500; 
+}
+.edit-btn,
+.delete-btn {
+  font-size: 14px; /* Smaller text */
+  padding: 4px 6px; /* Smaller clickable area */
+  cursor: pointer;
+}
+
+
+.edit-btn {
+    font-size: 18px;
+  color: powderblue;
+}
+
+.delete-btn {
+    font-size: 18px;
+  color: red;
+}
+/* Increase size of checkbox */
+#list-container input[type="checkbox"] {
+  width: 18px;  /* Increase width */
+  height: 18px; /* Increase height */
+  transform: scale(1.5); /* Alternative method to scale up */
+  cursor: pointer; /* Makes it feel clickable */
+}
+#list-container label {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Space between checkbox and text */
+}
+
+
+
+
+
+
